@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Gracias por tu compra!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            background: #ffe6f0; /* rosa suave */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: #fff0f5; /* rosa pastel */
+            padding: 50px 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            max-width: 600px;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Confetti simple con pseudo-elementos */
+        .container::before {
+            content: "🎀✨💖";
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2rem;
+            animation: float 2s infinite alternate;
+        }
+
+        @keyframes float {
+            0% { transform: translateX(-50%) translateY(0); }
+            100% { transform: translateX(-50%) translateY(-10px); }
+        }
+
+        h1 {
+            font-family: 'Parisienne', cursive;
+            color: #ff69b4;
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #333;
+            font-size: 1.1em;
+            margin-bottom: 25px;
+        }
+
+        .order-details {
+            background: #ffd6e8;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .order-details h2 {
+            color: #ff1493;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .order-details ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .order-details li {
+            margin-bottom: 8px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ff69b4;
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ff1493;
+            transform: translateY(-3px);
+        }
+
+        .social {
+            margin-top: 25px;
+        }
+
+        .social a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #ff69b4;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .social a:hover {
+            color: #ff1493;
+        }
+		.store-btn {
+    background-color: #ffb6c1; /* rosa más claro */
+    margin-top: 20px;
+}
+
+.store-btn:hover {
+    background-color: #ff69b4;
+    transform: translateY(-3px);
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>¡Gracias por tu compra! 💖</h1>
+        <p>Hola <strong>[Nombre del cliente]</strong>, tu pedido ha sido recibido con éxito. ¡Nos encanta que hayas elegido nuestros productos de maquillaje para tu estilo único!</p>
+        
+        <div class="order-details">
+            <h2>Detalles del pedido:</h2>
+            <ul>
+                <li><strong>Número de pedido:</strong> [123456]</li>
+                <li><strong>Fecha:</strong> [09/12/2025]</li>
+               
+            </ul>
+        </div>
+
+        <p>Recibirás un correo con la confirmación de tu envío y el número de seguimiento. ¡Prepárate para lucir tu nuevo look! ✨</p>
+        
+
+        <div class="social">
+            <p>Síguenos en redes sociales:</p>
+            <a href="#">Instagram</a> | 
+            <a href="#">Facebook</a> | 
+            <a href="#">TikTok</a>
+        </div>
+		<!-- Botón de volver a la tienda -->
+<a href="proyectomodulo1.html" class="btn store-btn">Volver a la tienda</a>
+
+    </div>
+	
+	
+</body>
+</html>

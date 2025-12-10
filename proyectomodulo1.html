@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa de Maquillaje</title>
+
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial;
+            background-image: url("modelo1.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+            text-align: center;
+            color: #A6447B;
+        }
+
+        header{
+            background: #FFD9F0;
+            padding: 20px;
+            font-size: 35px;
+            font-weight: bold;
+            color: #A6447B;
+        }
+
+        /* Texto en movimiento */
+        .marquee{
+            background: #F288C9;
+            color: white;
+            padding: 10px;
+            font-size: 22px;
+            animation: moverTexto 12s linear infinite;
+            width: 100%;
+            position: relative;
+        }
+
+        @keyframes moverTexto{
+            0%{ left: 100%; }
+            100%{ left: -100%; }
+        }
+
+        /* Imagen en movimiento */
+        .movImg{
+            width: 450px;
+            animation: flotar 4s infinite alternate;
+            border-radius: 10px;
+        }
+
+        @keyframes flotar{
+            0%{ transform: translateY(0); }
+            100%{ transform: translateY(-20px); }
+        }
+
+        .contenedor{
+            background: rgba(255,255,255,0.8);
+            padding: 25px;
+            margin: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        h2{
+            color: #A6447B;
+            font-size: 28px;
+        }
+
+        p{
+            font-size: 17px;
+            line-height: 1.5;
+        }
+
+        /* Productos */
+         .contenedor {
+        text-align: center;
+        padding: 40px 20px;
+        font-family: "Poppins", sans-serif;
+    }
+
+    .contenedor h2 {
+        font-size: 34px;
+        margin-bottom: 25px;
+        color: #d08cab; /* tono rosado elegante */
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    .productos {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 25px;
+        padding: 10px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .producto {
+        background: #fff;
+        padding: 18px;
+        border-radius: 18px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: 0.3s;
+        font-size: 18px;
+        font-weight: 600;
+        color: #c86a9a;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .producto img {
+        width: 100%;
+        border-radius: 14px;
+        margin-bottom: 12px;
+        transition: 0.3s;
+    }
+
+    .producto:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 7px 18px rgba(0,0,0,0.15);
+    }
+
+    .producto:hover img {
+        transform: scale(1.05);
+
+        }
+/* FORMULARIO MODERNO */
+.form-moderno{
+    background: #FFE4F4;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    margin: auto;
+    box-shadow: 0 0 15px rgba(166, 68, 123, 0.3);
+}
+
+.form-moderno label{
+    font-size: 16px;
+    color: #A6447B;
+    font-weight: bold;
+}
+
+.input-group{
+    margin-bottom: 20px;
+    text-align: left;
+    width: 100%;
+}
+
+.form-moderno input,
+.form-moderno textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    font-size: 15px;
+    border: 2px solid #E8A7CF;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    background: white;
+}
+
+/* Efecto al hacer click */
+.form-moderno input:focus,
+.form-moderno textarea:focus{
+    border-color: #F288C9;
+    box-shadow: 0 0 8px #F288C9;
+}
+
+/* BOTÓN */
+.form-moderno button{
+    width: 60%;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #A6447B, #F288C9);
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.form-moderno button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(242, 136, 201, 0.7);
+}
+
+ font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #ffe6f0, #fff0f5);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .pedido-container {
+            background: #fff;
+            padding: 50px 40px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(255,105,180,0.2);
+            width: 90%;
+            max-width: 650px;
+        }
+
+        h2 {
+            font-family: 'Parisienne', cursive;
+            font-size: 3em;
+            color: #ff69b4;
+            text-align: center;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        h2::after {
+            content: "💖";
+            position: absolute;
+            right: -40px;
+            top: 0;
+            font-size: 1.5em;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .select-group, .input-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-weight: 500;
+            color: #ff1493;
+            margin-bottom: 8px;
+        }
+
+        select, input, textarea {
+            padding: 12px 15px;
+            border-radius: 20px;
+            border: 1px solid #ffb6c1;
+            font-size: 1em;
+            outline: none;
+            transition: all 0.3s;
+            background: #fff0f5;
+        }
+
+        select:focus, input:focus, textarea:focus {
+            border-color: #ff69b4;
+            box-shadow: 0 0 10px rgba(255,105,180,0.3);
+        }
+
+        .direccion-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        @media (max-width: 550px) {
+            .direccion-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        button {
+            padding: 16px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #ff69b4, #ff1493);
+            color: white;
+            font-weight: bold;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(255,105,180,0.3);
+        }
+
+        button:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 20px rgba(255,105,180,0.4);
+        }
+
+        /* Títulos de sección */
+        h3 {
+            color: #ff69b4;
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            font-family: 'Parisienne', cursive;
+        }
+
+        /* Iconos de productos */
+        .product-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .product-label span {
+            font-size: 1.3em;
+            }
+			/* === Estilos generales del formulario === */
+#pedidoForm {
+  max-width: 450px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Títulos */
+#pedidoForm h2 {
+  font-size: 18px;
+  margin-top: 20px;
+  color: #d45b8c;
+  text-align: center;
+}
+
+/* Labels */
+#pedidoForm label {
+  display: block;
+  margin-top: 15
+
+        }
+
+    </style>
+</head>
+<body>
+
+<header>🎀 MARY JAY 🎀</header>
+
+<div class="marquee">🌸 ¡Bienvenida a la tienda oficial de maquillaje Pink Beauty! 🌸</div>
+
+<br>
+
+<div class="contenedor">
+    <h2>Sobre Nosotros</h2>
+
+    <img src="masmodelos.png" class="movImg">
+
+    <p>
+        Nuestro emprendimiento de maquillaje nace con la ilusión de llevar belleza<br>
+        y estilo a cada persona. Creemos que el maquillaje no solo transforma la<br>
+        apariencia, sino también la seguridad y la expresión personal. Cada uno de<br>
+        nuestros productos está elaborado con ingredientes de alta calidad que<br>
+        cuidan tu piel y resaltan tu belleza natural. Somos una marca creada por<br>
+        mujeres y para mujeres que desean brillar en todo momento.<br>
+    </p>
+
+    <p>
+        En nuestra tienda encontrarás una gran variedad de productos diseñados<br>
+        especialmente para cada necesidad. Desde tonos suaves y naturales, hasta<br>
+        colores intensos y vibrantes que expresan tu personalidad. Además, contamos<br>
+        con colecciones especiales que siguen las últimas tendencias del maquillaje.<br>
+        Nuestro compromiso es ofrecerte productos accesibles, de calidad y con un<br>
+        diseño increíble. ¡Descubre hoy tu mejor versión con Pink Beauty!<br>
+    </p>
+
+    <!-- VIDEO ENTRE PARRAFO 2 Y 3 -->
+    <center>
+        <video width="400" controls>
+            <source src="0.mp4">
+        </video>
+    </center>
+
+    <p>
+        Cada compra que realizas apoya a emprendedores locales y a un equipo<br>
+        apasionado por el mundo del maquillaje. Buscamos inspirarte a experimentar<br>
+        con colores, texturas y estilos diferentes. Nuestro catálogo se renueva<br>
+        constantemente para ofrecerte lo mejor del mercado. Gracias por confiar en<br>
+        Pink Beauty, una familia de belleza, creatividad y autenticidad.<br>
+    </p>
+</div>
+
+<!-- PRODUCTOS CON IMÁGENES -->
+<div class="contenedor">
+    <h2>Productos</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="rimel.png">
+            Rimel
+        </div>
+
+        <div class="producto">
+            <img src="labial.png">
+            Labial
+        </div>
+
+        <div class="producto">
+            <img src="gloss.png">
+            Gloss
+        </div>
+
+        <div class="producto">
+            <img src="rubor.png">
+            Rubor
+        </div>
+
+        <div class="producto">
+            <img src="iluminador.png">
+            Iluminador
+        </div>
+    </div>
+</div>
+ <form id="pedidoForm" action="https://formspree.io/f/mzznjyeq" method="POST">
+    <label>Nombre completo:</label>
+    <input type="text"  name="nombre" required>
+    
+     <label>Correo electrónico:</label>
+    <input type="email" name="email" required>
+
+    <h2>Selecciona tu pedido </h2>
+
+<div id="pedidoContainer">
+
+  <label>Pan que deseas:</label>
+  <select id="panSeleccion">
+    <option>rimel</option>
+    <option>gloss</option>
+    <option>labial</option>
+    <option>rubor</option>
+    <option>iluminador</option>
+    
+  </select>
+
+  <label>Cantidad:</label>
+  <input type="number" id="cantidadSeleccion" min="1">
+
+  <button type="button" onclick="agregarPedido()">➕ Agregar otro producto</button>
+
+  <ul id="listaPedidos"></ul>
+
+  <!-- Campo oculto para enviar todos los panes juntos -->
+  <input type="hidden" name="pedido" id="pedidoFinal">
+
+</div>
+
+<script>
+  let pedidos = [];
+
+  function agregarPedido() {
+    const pan = document.getElementById("panSeleccion").value;
+    const cantidad = document.getElementById("cantidadSeleccion").value;
+
+    if (cantidad === "" || cantidad < 1) {
+      alert("Por favor ingresa una cantidad válida");
+      return;
+    }
+
+    const texto = `${cantidad} ${pan}(s)`;
+    pedidos.push(texto);
+
+    document.getElementById("listaPedidos").innerHTML += `<li>${texto}</li>`;
+
+    // Guardar todo en un solo texto para enviar a Formspree
+    document.getElementById("pedidoFinal").value = pedidos.join(", ");
+    
+    document.getElementById("cantidadSeleccion").value = "";
+  }
+</script>
+    <label>Indicaciones:</label>
+    <textarea rows="4" name="nota"></textarea>
+
+    <button type="submit">Enviar Pedido</button>
+  </form> 
+
+   <p id="mensaje-confirmacion">¡Gracias por tu compra! regresa pronto.</p>
+</section>
+
+<!-- UBICACIÓN -->
+<section id="ubicacion">
+  <h2 class="titulo-agua">UBICACION
+
+  <p style="font-size:18px; text-align:center;">
+    📍 Nos encontramos en:  
+    <b>Tamaulipas, México</b>
+  </p>
+
+  <iframe 
+    style="display:block; margin:auto; border-radius:15px;"
+    width="80%" height="300"
+    src="https://maps.google.com/maps?q=Tamaulipas%20Mexico&t=&z=13&ie=UTF8&iwloc=&output=embed">
+  </iframe>
+</section>
+
+<footer>
+  © 2025 MARYJAY cosmetics - linda linea.
+</footer>
+
+<script>
+document.getElementById("pedidoForm").addEventListener("submit", function(e) {
+  e.preventDefault(); // evita que Formspree cargue su página
+
+  const formData = new FormData(this);
+
+  fetch("https://formspree.io/f/mzznjyeq", {
+    method: "POST",
+    body: formData,
+    headers: { "Accept": "application/json" }
+  })
+  .then(() => {
+    // ahora SÍ redirigimos a tu página gracias
+    window.location.href = "gracias.html";
+  })
+  .catch(() => {
+    alert("Hubo un error, intenta otra vez");
+  });
+});
+</script>
+</body>
+</html>
+<
+        </form>
+    </div>
+</body>
+</html>
+        </form>
+    </div>
+</body>
+</html>
